@@ -1,0 +1,51 @@
+[
+  {
+    "tradition": "General Christian",
+    "topic": "The Nature of Salvation and Faith",
+    "source": "Mere Christianity Consensus",
+    "reference": "Ephesians 2:8-10, John 3:16",
+    "content": "Historic Christianity universally confesses that salvation is a gift of God's sovereign grace, received through faith in the person, death, and resurrection of Jesus Christ. While traditions frame the mechanics of perseverance and sacraments differently, all orthodox Christians agree that Christ alone is Savior, and that genuine faith issues forth in a life transformed by love, repentance, and good works."
+  },
+  {
+    "tradition": "Catholic",
+    "topic": "The Seven Sacraments and the Eucharist",
+    "source": "Catechism of the Catholic Church",
+    "reference": "John 6:51-58, 1 Corinthians 11:23-26",
+    "content": "The Catholic Church teaches that the sacraments are efficacious signs of grace instituted by Christ and entrusted to the Church. In the Holy Eucharist, by the power of the Holy Spirit and the words of Christ, the substance of bread and wine is truly transformed (transubstantiation) into the Body, Blood, Soul, and Divinity of our Lord Jesus Christ, making present the one sacrifice of Calvary."
+  },
+  {
+    "tradition": "Anglican",
+    "topic": "The Via Media and the Three-Legged Stool",
+    "source": "Richard Hooker / Thirty-Nine Articles",
+    "reference": "2 Timothy 3:16-17",
+    "content": "Anglicanism understands Christian truth through the harmonious balance of Scripture, Tradition, and Reason. Scripture contains all things necessary to salvation as the primary authority; Tradition provides the historical wisdom and liturgical continuity of the Church; and Reason is the God-given faculty through which believers discern, interpret, and apply divine truth in every generation."
+  },
+  {
+    "tradition": "Baptist",
+    "topic": "Believer's Baptism and Scripture Alone",
+    "source": "Baptist Faith and Message",
+    "reference": "Romans 6:3-5, Matthew 28:19-20",
+    "content": "Baptist theology emphasizes that Christian baptism is the immersion of a believer in water in the name of the Father, the Son, and the Holy Spirit. It is an act of obedience symbolizing the believer's faith in a crucified, buried, and risen Savior, and the believer's death to sin and resurrection to walk in newness of life. Baptism is an ordinance for believers only (credobaptism), and the Bible is the sole rule of faith and practice."
+  },
+  {
+    "tradition": "Pentecostal / Charismatic",
+    "topic": "Baptism in the Holy Spirit and Ongoing Gifts",
+    "source": "Pentecostal Statements of Faith (Assemblies of God / Church of God)",
+    "reference": "Acts 1:8, Acts 2:4, 1 Corinthians 12:4-11",
+    "content": "Pentecostal and Charismatic Christians believe that the baptism in the Holy Spirit is a distinct and empowering experience subsequent to conversion. The initial physical sign of this baptism has historically been understood as speaking in other tongues as the Spirit gives utterance (Acts 2:4). Furthermore, all gifts of the Holy Spirit outlined in 1 Corinthians 12—including prophecy, healing, and discernment—remain vital and operational for the Church today."
+  },
+  {
+    "tradition": "Reformed",
+    "topic": "The Sovereignty of God and Covenant Theology",
+    "source": "Westminster Confession of Faith",
+    "reference": "Romans 9:15-18, Ephesians 1:4-11",
+    "content": "Reformed theology highlights the absolute majesty and sovereignty of God over creation, history, and human redemption. Salvation is entirely of the Lord (monergism) through God's unconditional election, particular redemption, effectual grace, and the perseverance of the saints (TULIP). God relates to humanity through covenants, with children of believers included in the covenant community through infant baptism."
+  },
+  {
+    "tradition": "Orthodox",
+    "topic": "Theosis and Holy Tradition",
+    "source": "Orthodox Patristic Consensus (St. Athanasius / St. Gregory Palamas)",
+    "reference": "2 Peter 1:4, Psalm 82:6",
+    "content": "Eastern Orthodox theology views salvation not primarily as a legal transaction, but as healing and Theosis (deification)—becoming partakers of the divine nature by grace. Through participation in the Holy Mysteries (Sacraments), the liturgical life, ascetic discipline, and unceasing prayer, the human person is transfigured by God's uncreated energies, growing into eternal communion with the Holy Trinity."
+  }
+]
